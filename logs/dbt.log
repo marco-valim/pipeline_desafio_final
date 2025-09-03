@@ -1,0 +1,88 @@
+[0m14:13:37.486910 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c33c39eaf90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c33c54e9a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c33c29efc50>]}
+
+
+============================== 14:13:37.490767 | b8facdd1-1e73-4190-9484-2ead7ffb899e ==============================
+[0m14:13:37.490767 [info ] [MainThread]: Running with dbt=1.10.9
+[0m14:13:37.491216 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'debug': 'False', 'no_print': 'None', 'printer_width': '80', 'invocation_command': 'dbt init dbt_project', 'version_check': 'True', 'static_parser': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_format': 'default', 'profiles_dir': '/home/marcovalim/.dbt', 'log_cache_events': 'False', 'partial_parse': 'True', 'introspect': 'True', 'write_json': 'True', 'empty': 'None', 'quiet': 'False', 'target_path': 'None', 'indirect_selection': 'eager'}
+[0m14:13:37.501517 [debug] [MainThread]: Starter project path: /home/marcovalim/miniconda3/lib/python3.13/site-packages/dbt/include/starter_project
+[0m14:13:37.504484 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:13:37.504780 [info ] [MainThread]: Setting up your profile.
+[0m14:14:49.965695 [info ] [MainThread]: Profile dbt_project written to /home/marcovalim/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m14:14:49.973532 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 72.538734, "process_in_blocks": "47888", "process_kernel_time": 0.179376, "process_mem_max_rss": "105412", "process_out_blocks": "80", "process_user_time": 0.958356}
+[0m14:14:49.974072 [debug] [MainThread]: Command `dbt init` succeeded at 14:14:49.973962 after 72.54 seconds
+[0m14:14:49.974408 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c33c28c2d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c33c25b8830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c33c2841590>]}
+[0m14:14:49.974743 [debug] [MainThread]: Flushing usage events
+[0m14:14:50.918434 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:46:25.122253 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee4f18faf90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee4f34d1a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee4f08ffc50>]}
+
+
+============================== 15:46:25.126279 | 11fcd580-16c4-4098-898f-da5403627531 ==============================
+[0m15:46:25.126279 [info ] [MainThread]: Running with dbt=1.10.9
+[0m15:46:25.126703 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'warn_error': 'None', 'log_cache_events': 'False', 'target_path': 'None', 'empty': 'None', 'no_print': 'None', 'quiet': 'False', 'profiles_dir': '/home/marcovalim/.dbt', 'partial_parse': 'True', 'use_colors': 'True', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'log_path': 'logs', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'invocation_command': 'dbt init dbt_project', 'debug': 'False', 'write_json': 'True', 'static_parser': 'True', 'printer_width': '80', 'log_format': 'default', 'introspect': 'True'}
+[0m15:46:25.136833 [info ] [MainThread]: A project called dbt_project already exists here.
+[0m15:46:25.137777 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.07057929, "process_in_blocks": "51336", "process_kernel_time": 0.167995, "process_mem_max_rss": "101636", "process_out_blocks": "16", "process_user_time": 1.001939}
+[0m15:46:25.138100 [debug] [MainThread]: Command `dbt init` succeeded at 15:46:25.138029 after 0.07 seconds
+[0m15:46:25.138345 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee4f07cc640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee4f07d17f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee4f0751150>]}
+[0m15:46:25.138627 [debug] [MainThread]: Flushing usage events
+[0m15:46:25.908553 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:46:44.606236 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7364f7ffef90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7364f9af5a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7364f7003c50>]}
+
+
+============================== 15:46:44.608698 | afdd38f5-328e-4771-823c-42c1553c786d ==============================
+[0m15:46:44.608698 [info ] [MainThread]: Running with dbt=1.10.9
+[0m15:46:44.609106 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt init dbt_project', 'warn_error': 'None', 'log_path': 'logs', 'debug': 'False', 'static_parser': 'True', 'profiles_dir': '/home/marcovalim/.dbt', 'printer_width': '80', 'partial_parse': 'True', 'quiet': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'log_format': 'default', 'introspect': 'True', 'no_print': 'None', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'fail_fast': 'False', 'empty': 'None'}
+[0m15:46:44.622516 [debug] [MainThread]: Starter project path: /home/marcovalim/miniconda3/lib/python3.13/site-packages/dbt/include/starter_project
+[0m15:46:44.626883 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:46:44.627207 [info ] [MainThread]: Setting up your profile.
+[0m15:49:59.635434 [info ] [MainThread]: Profile dbt_project written to /home/marcovalim/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:49:59.636543 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 195.08376, "process_in_blocks": "9800", "process_kernel_time": 0.14143, "process_mem_max_rss": "105228", "process_out_blocks": "80", "process_user_time": 1.003953}
+[0m15:49:59.637008 [debug] [MainThread]: Command `dbt init` succeeded at 15:49:59.636914 after 195.08 seconds
+[0m15:49:59.637321 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7364f6ed2c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7364f6db0830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7364f6e55590>]}
+[0m15:49:59.637675 [debug] [MainThread]: Flushing usage events
+[0m15:50:00.421817 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:38:33.801815 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x760c2540ef90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x760c26f75a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x760c243ffed0>]}
+
+
+============================== 23:38:33.805645 | 575ff88e-9c4f-4703-a3ce-189e4fee8b4f ==============================
+[0m23:38:33.805645 [info ] [MainThread]: Running with dbt=1.10.9
+[0m23:38:33.806028 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'target_path': 'None', 'indirect_selection': 'eager', 'quiet': 'False', 'invocation_command': 'dbt docs generate', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs', 'partial_parse': 'True', 'use_colors': 'True', 'log_format': 'default', 'printer_width': '80', 'profiles_dir': '/home/marcovalim/.dbt', 'fail_fast': 'False', 'cache_selected_only': 'False', 'empty': 'None', 'log_cache_events': 'False', 'no_print': 'None', 'introspect': 'True', 'warn_error': 'None'}
+[0m23:38:33.806353 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/marcovalim/PROJETOS/pipeline-desafio-final/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:38:33.807405 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": false, "command_wall_clock_time": 0.058943853, "process_in_blocks": "49376", "process_kernel_time": 0.193519, "process_mem_max_rss": "101156", "process_out_blocks": "8", "process_user_time": 0.95046}
+[0m23:38:33.807778 [debug] [MainThread]: Command `dbt docs generate` failed at 23:38:33.807703 after 0.06 seconds
+[0m23:38:33.808026 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x760c24507360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x760c245217f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x760c24269150>]}
+[0m23:38:33.808311 [debug] [MainThread]: Flushing usage events
+[0m23:38:34.613484 [debug] [MainThread]: An error was encountered while trying to flush usage events

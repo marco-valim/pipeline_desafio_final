@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: mart_pagamentos_por_municipio
+    description: "Tabela analítica com os valores de pagamentos agregados por município e mês."
+    columns:
+      - name: municipio_cod_ibge
+        tests:
+          - not_null
+      - name: valor_total_pago
+        tests:
+          - not_null

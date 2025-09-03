@@ -1,0 +1,14 @@
+# Crie este arquivo em: dbt_project/profiles.yml
+
+dbt_project:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DB_HOST', 'localhost') }}"
+      user: "{{ env_var('DB_USER', 'postgres') }}"
+      password: "{{ env_var('DB_PASSWORD', 'postgres') }}"
+      port: 5432
+      dbname: "{{ env_var('DB_NAME', 'airflow') }}"
+      schema: public
+      threads: 4

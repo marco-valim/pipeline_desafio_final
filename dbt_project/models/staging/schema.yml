@@ -1,0 +1,33 @@
+# dbt_project/models/staging/schema.yml
+
+version: 2
+
+sources:
+  - name: dados_brutos
+    description: "Fonte de dados brutos do Portal da Transparência."
+    schema: raw
+    tables:
+      - name: raw_auxilio_emergencial
+        description: "Tabela com pagamentos mensais do Auxílio Emergencial por beneficiário."
+
+models:
+  - name: stg_auxilio_emergencial
+    description: "Modelo de staging para os dados de pagamento do Auxílio Emergencial. Limpeza básica aplicada."
+    columns:
+      - name: id_pagamento
+        description: "Chave primária única para cada registro de pagamento."
+        tests:
+          - unique
+          - not_null
+      
+      # CORREÇÃO 1: O nome da coluna foi ajustado para 'beneficiario_nis'
+      - name: beneficiario_nis
+        description: "NIS do beneficiário do auxílio."
+        tests:
+          - not_null
+      
+      # CORREÇÃO 2: Removemos o teste de tipo inválido e mantivemos um teste útil
+      - name: valor_pago
+        description: "Valor em Reais (R$) pago no mês."
+        tests:
+          - not_null

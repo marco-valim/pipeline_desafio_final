@@ -1,0 +1,17 @@
+# Este arquivo deve listar apenas as dependências ADICIONAIS
+# que não vêm pré-instaladas na imagem base da Astronomer.
+
+# Para as transformações com dbt no PostgreSQL
+dbt-postgres
+
+# Para a funcionalidade do Delta Lake e Spark
+delta-spark
+pyspark
+
+# Para o script de ingestão de dados (ingest_data.py)
+pandas
+requests
+SQLAlchemy
+psycopg2-binary
+
+streamlit
